@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    /* 🔥 ESSENCIAL */
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecalho {
+    background-color: #00ff2a;
+    color: #000000;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+section {
+    padding: 20px;
+}
+
+main {
+    flex: 1; 
+    display: flex;
+    gap: 20px;
+
+    max-width: 1000px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
